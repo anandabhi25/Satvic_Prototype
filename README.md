@@ -4,7 +4,9 @@ A fully local, vanilla HTML/CSS/JavaScript candidate concept. It is **not an off
 
 ## Run and test
 
-From `/workspace/Satvic_Prototype`:
+Live: https://anandabhi25.github.io/Satvic_Prototype/
+
+From the repository root:
 
 ```sh
 python3 -m http.server 8000
@@ -38,9 +40,10 @@ Tests require Node.js and Chromium at `/usr/bin/chromium`, or set `CHROMIUM_PATH
 - `journey.js`: breathing and optional non-clinical wellbeing reflection.
 - `community.js`: demo friend invitation generation/copy/share; earlier discovery guide is superseded by the v2 FAQ.
 - `styles.css`, `assets/`: supplied logo, screenshot-derived images and cream/sage/earth styling. Images are research materials, not a commercial rights clearance. The simple fruit-bowl image is explicitly illustrative.
-- `tests/model.cjs`, `tests/research-v2.cjs`: current unit and browser suites. `tests/archive/prototype.cjs` is the historical pre-v2 suite, retained for reference and superseded because navigation and FAQ behavior changed.
+- `experience.js`, `language.js`: daily check-in, appearance and English/Hindi preferences.
+- `tests/model.cjs`, `tests/research-v2.cjs`, `tests/daily6.cjs`, `tests/accordion6.cjs`: current unit and browser suites, all run by `npm test`. `tests/archive/prototype.cjs` is the historical pre-v2 suite, retained for reference and superseded because navigation and FAQ behavior changed.
 - `screenshots/v2-*`: current-release evidence. Earlier screenshot filenames are historical.
-- `QA_REPORT.md`, `EVIDENCE_AND_BACKLOG.md`: executed checks, limitations, source classes and deferred work.
+- [`docs/QA_REPORT.md`](docs/QA_REPORT.md), [`docs/EVIDENCE_AND_BACKLOG.md`](docs/EVIDENCE_AND_BACKLOG.md): executed checks, limitations, source classes and deferred work.
 
 ## Existing features retained
 
@@ -54,7 +57,7 @@ Satvic Saathi has both a discreet persistent launcher and a visible chat entry i
 
 ## Assignment mapping (added 4 Nov 2026)
 
-- **Problem addressed:** top-of-funnel friction: paywall before value, forced sign-up/OTP, no beginner pace, no data-saving option (see `EVIDENCE_AND_BACKLOG.md`).
+- **Problem addressed:** top-of-funnel friction: paywall before value, forced sign-up/OTP, no beginner pace, no data-saving option (see [`docs/EVIDENCE_AND_BACKLOG.md`](docs/EVIDENCE_AND_BACKLOG.md)).
 - **Persona states:** Kavya (new, free), Riya (returning, free), Anand (enrolled sample), Gaurav (programme completed). The greeting now follows the selected persona.
 - **Player additions:** 0.5x pace and an illustrative Data saver control; the player is still a simulated timeline.
 - **Chatbot (Satvic Saathi) scope:** workshops, recipes and landing-page content only; no health advice.

@@ -1,2 +1,8 @@
 node_modules/
 __pycache__/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
